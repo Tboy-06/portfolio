@@ -618,7 +618,9 @@ const reduce = matchMedia('(prefers-reduced-motion: reduce)');
 const A = () => window.anime;
 
 /* Swap an image only after the new one has decoded, with a cross-fade where supported. */
+const SHOTS = window.SHOTS || {};  /* filled in by build.py for the all-in-one copy */
 async function swapImage(img, src, alt) {
+  src = SHOTS[src] || src;
   const next = new Image();
   next.src = src;
   try { await next.decode(); } catch (e) {}
