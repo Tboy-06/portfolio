@@ -315,7 +315,7 @@ section { padding-block: clamp(72px, 10vw, 128px); }
         <span class="thumb" aria-hidden="true"></span>
         <button type="button" aria-pressed="true" data-src="shots/rute-setups.webp" data-alt="RUTE Trading's Setups screen: trade setups with stop, entry and target on one ruler">RUTE Trading</button>
         <button type="button" aria-pressed="false" data-src="shots/factory-create.webp" data-alt="Content Factory's Create screen: topic field, eight visual styles and a 9:16 frame monitor">Content Factory</button>
-        <button type="button" aria-pressed="false" data-src="shots/threatscan-main.webp" data-alt="ThreatScan Pro flagging a fake PayPal sign-in link as critical risk, with the features behind the verdict">ThreatScan Pro</button>
+        <button type="button" aria-pressed="false" data-src="shots/threatscan-main.webp" data-alt="ThreatScan Pro rating a fake PayPal sign-in link as critical risk, over 99% chance of phishing, with the features behind the verdict">ThreatScan Pro</button>
         <button type="button" aria-pressed="false" data-src="shots/foodsnap-match.webp" data-alt="FoodSnap matching a photo of egusi soup to its recipe">FoodSnap</button>
       </div>
       <div class="stage-shot">
@@ -470,21 +470,28 @@ section { padding-block: clamp(72px, 10vw, 128px); }
           <h3 id="p-ts">ThreatScan Pro</h3>
           <div class="p-meta"><span class="tag fyp">Final year project</span><span>2026</span><a class="repo" href="https://github.com/Tboy-06/for-now">Code on GitHub</a></div>
         </div>
-        <div class="viewer">
+        <div class="viewer" data-viewer>
           <figure>
-            <img src="shots/threatscan-main.webp" width="1440" height="900" loading="lazy" alt="ThreatScan Pro flagging a fake PayPal sign-in link as critical risk, with the features behind the verdict">
-            <div class="v-bar"><figcaption>A fake sign-in link, flagged as critical risk</figcaption></div>
+            <img src="shots/threatscan-main.webp" width="1440" height="900" loading="lazy" alt="ThreatScan Pro rating a fake PayPal sign-in link as critical risk, over 99% chance of phishing, with the features behind the verdict">
+            <div class="v-bar">
+              <figcaption>Scanner: a fake sign-in link, and why it was flagged</figcaption>
+              <nav class="pager" aria-label="ThreatScan Pro screens"></nav>
+            </div>
           </figure>
+          <template>
+            <i data-src="shots/threatscan-main.webp" data-cap="Scanner: a fake sign-in link, and why it was flagged" data-alt="ThreatScan Pro rating a fake PayPal sign-in link as critical risk, over 99% chance of phishing, with the features behind the verdict"></i>
+            <i data-src="shots/threatscan-perf.webp" data-cap="Model performance: tested on sites the models never saw" data-alt="ThreatScan Pro's Model performance tab: 95.3% grouped cross-validation accuracy, 64.6% recall and 0% false alarms on held-out sites, with a table for each model"></i>
+          </template>
         </div>
         <div class="p-body">
           <p class="p-what">Checks a link for phishing before you open it. It reads 36 features from the URL and three models vote on the verdict, trained on 5,000 URLs.</p>
           <div>
             <h4>What's inside</h4>
             <ul>
-              <li>Random forest, linear SVM and decision tree, voting together</li>
-              <li>Expands shortened links before scoring them</li>
-              <li>Shows which features pushed the verdict</li>
-              <li>Every scan logged to SQLite with parameterised queries</li>
+              <li>Random forest, linear SVM and decision tree, voting on every scan</li>
+              <li>95.3% accuracy in grouped cross-validation, and no false alarms on sites it never saw</li>
+              <li>Explains each verdict with how much every feature added</li>
+              <li>Expands shortened links safely, and logs every scan to SQLite</li>
             </ul>
           </div>
           <div class="stack">
@@ -545,11 +552,11 @@ section { padding-block: clamp(72px, 10vw, 128px); }
     <div class="wrap">
       <div class="sec-head">
         <h2 id="year-h">2026 in commits</h2>
-        <p>173 public commits across these four repos since April. The final year projects came first, then the personal builds took over.</p>
+        <p>174 public commits across these four repos since April. The final year projects came first, then the personal builds took over.</p>
       </div>
       <div class="chart-wrap" id="chart">
         <svg class="chart" viewBox="0 0 740 264" role="img" aria-labelledby="chart-t">
-          <title id="chart-t">Commits per month in 2026: April 11, May 7, June 3, July 0, August 1, September 4, October 0, November 57, December 90</title>
+          <title id="chart-t">Commits per month in 2026: April 11, May 7, June 3, July 0, August 1, September 4, October 0, November 57, December 91</title>
           <g aria-hidden="true">
             <line class="grid" x1="48" x2="700" y1="232" y2="232"/>
             <line class="grid" x1="48" x2="700" y1="128" y2="128"/>
@@ -566,10 +573,10 @@ section { padding-block: clamp(72px, 10vw, 128px); }
             <text class="axis" x="537" y="258" text-anchor="middle">Oct</text>
             <text class="axis" x="618.5" y="258" text-anchor="middle">Nov</text>
             <text class="axis" x="700" y="258" text-anchor="middle">Dec</text>
-            <path class="area" d="M48.0 209.1 C75.2 211.9 102.3 214.7 129.5 217.4 C156.7 220.2 183.8 223.3 211.0 225.8 C238.2 228.2 265.3 232.0 292.5 232.0 C319.7 232.0 346.8 231.3 374.0 229.9 C401.2 228.5 428.3 223.7 455.5 223.7 C482.7 223.7 509.8 232.0 537.0 232.0 C564.2 232.0 591.3 144.6 618.5 113.4 C645.7 82.2 672.8 67.7 700.0 44.8 L700 232 L48 232 Z"/>
-            <path class="line" d="M48.0 209.1 C75.2 211.9 102.3 214.7 129.5 217.4 C156.7 220.2 183.8 223.3 211.0 225.8 C238.2 228.2 265.3 232.0 292.5 232.0 C319.7 232.0 346.8 231.3 374.0 229.9 C401.2 228.5 428.3 223.7 455.5 223.7 C482.7 223.7 509.8 232.0 537.0 232.0 C564.2 232.0 591.3 144.6 618.5 113.4 C645.7 82.2 672.8 67.7 700.0 44.8"/>
+            <path class="area" d="M48.0 209.1 C75.2 211.9 102.3 214.7 129.5 217.4 C156.7 220.2 183.8 223.3 211.0 225.8 C238.2 228.2 265.3 232.0 292.5 232.0 C319.7 232.0 346.8 231.3 374.0 229.9 C401.2 228.5 428.3 223.7 455.5 223.7 C482.7 223.7 509.8 232.0 537.0 232.0 C564.2 232.0 591.3 145.0 618.5 113.4 C645.7 81.9 672.8 66.3 700.0 42.7 L700 232 L48 232 Z"/>
+            <path class="line" d="M48.0 209.1 C75.2 211.9 102.3 214.7 129.5 217.4 C156.7 220.2 183.8 223.3 211.0 225.8 C238.2 228.2 265.3 232.0 292.5 232.0 C319.7 232.0 346.8 231.3 374.0 229.9 C401.2 228.5 428.3 223.7 455.5 223.7 C482.7 223.7 509.8 232.0 537.0 232.0 C564.2 232.0 591.3 145.0 618.5 113.4 C645.7 81.9 672.8 66.3 700.0 42.7"/>
             <clipPath id="hl-clip"><rect class="hl-rect" x="0" y="0" width="0" height="264"/></clipPath>
-            <path class="line-hl" clip-path="url(#hl-clip)" d="M48.0 209.1 C75.2 211.9 102.3 214.7 129.5 217.4 C156.7 220.2 183.8 223.3 211.0 225.8 C238.2 228.2 265.3 232.0 292.5 232.0 C319.7 232.0 346.8 231.3 374.0 229.9 C401.2 228.5 428.3 223.7 455.5 223.7 C482.7 223.7 509.8 232.0 537.0 232.0 C564.2 232.0 591.3 144.6 618.5 113.4 C645.7 82.2 672.8 67.7 700.0 44.8"/>
+            <path class="line-hl" clip-path="url(#hl-clip)" d="M48.0 209.1 C75.2 211.9 102.3 214.7 129.5 217.4 C156.7 220.2 183.8 223.3 211.0 225.8 C238.2 228.2 265.3 232.0 292.5 232.0 C319.7 232.0 346.8 231.3 374.0 229.9 C401.2 228.5 428.3 223.7 455.5 223.7 C482.7 223.7 509.8 232.0 537.0 232.0 C564.2 232.0 591.3 145.0 618.5 113.4 C645.7 81.9 672.8 66.3 700.0 42.7"/>
             <line class="xh" x1="0" x2="0" y1="24" y2="232"/>
             <circle class="dot" r="6" cx="0" cy="0"/>
             <g class="pill" transform="translate(0 0)"><rect x="-30" y="241" width="60" height="24" rx="12"/><text x="0" y="257" text-anchor="middle">Apr</text></g>
@@ -590,7 +597,7 @@ section { padding-block: clamp(72px, 10vw, 128px); }
           <tr><td>September</td><td>4</td><td>FoodSnap 4</td></tr>
           <tr><td>October</td><td>0</td><td>None</td></tr>
           <tr><td>November</td><td>57</td><td>Content Factory 57</td></tr>
-          <tr><td>December</td><td>90</td><td>Content Factory 62, RUTE Trading 28</td></tr>
+          <tr><td>December</td><td>91</td><td>Content Factory 62, RUTE Trading 28, ThreatScan Pro 1</td></tr>
         </tbody>
       </table></div>
     </div>
@@ -719,9 +726,9 @@ langRows.forEach((r, i) => {
 const months = [
   ['April 2026', 11, 'ThreatScan Pro 11'], ['May 2026', 7, 'ThreatScan Pro 7'], ['June 2026', 3, 'ThreatScan Pro 3'],
   ['July 2026', 0, 'No public commits'], ['August 2026', 1, 'FoodSnap 1'], ['September 2026', 4, 'FoodSnap 4'],
-  ['October 2026', 0, 'No public commits'], ['November 2026', 57, 'Content Factory 57'], ['December 2026', 90, 'Content Factory 62|RUTE Trading 28']
+  ['October 2026', 0, 'No public commits'], ['November 2026', 57, 'Content Factory 57'], ['December 2026', 91, 'Content Factory 62|RUTE Trading 28|ThreatScan Pro 1']
 ];
-const ys = [209.1, 217.4, 225.8, 232, 229.9, 223.7, 232, 113.4, 44.8];
+const ys = [209.1, 217.4, 225.8, 232, 229.9, 223.7, 232, 113.4, 42.7];
 const X0 = 48, STEP = 81.5;
 const chartWrap = document.getElementById('chart');
 const chartSvg = chartWrap.querySelector('svg');
