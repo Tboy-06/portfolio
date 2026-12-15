@@ -153,6 +153,8 @@ section { padding-block: clamp(72px, 10vw, 128px); }
 /* languages: bklit-style ring chart beside the list */
 .lang-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: var(--gap); align-items: center; }
 .ring { position: relative; margin: 0; max-width: 420px; width: 100%; justify-self: center; }
+.ring { cursor: pointer; -webkit-tap-highlight-color: transparent; border-radius: 50%; }
+.ring:focus-visible { outline: 2px solid var(--accent); outline-offset: 6px; }
 .ring svg { display: block; width: 100%; height: auto; }
 .ring .track { fill: none; stroke: var(--paper-2); stroke-width: 16; }
 .ring .arc { fill: none; stroke: var(--ink-3); stroke-opacity: .45; stroke-width: 16; stroke-linecap: round; transition: stroke .2s var(--ease), stroke-opacity .2s var(--ease); }
@@ -161,10 +163,15 @@ section { padding-block: clamp(72px, 10vw, 128px); }
 .ring-num { font-family: var(--display); font-size: clamp(1.75rem, 1.2rem + 1.6vw, 2.5rem); line-height: 1; font-variant-numeric: tabular-nums; }
 .ring-name { font-size: var(--step-0); color: var(--ink-2); margin-top: 6px; }
 .langs { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
-.lang { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 24px; align-items: start; padding: 22px 12px 22px 16px; border-bottom: 1px solid var(--rule); position: relative; cursor: default; transition: background-color .15s var(--ease); }
+.lang { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 24px; align-items: start; padding: 22px 12px 22px 16px; border-bottom: 1px solid var(--rule); position: relative; cursor: pointer; transition: background-color .15s var(--ease); }
 .lang::before { content: ""; position: absolute; left: 0; top: 22px; bottom: 22px; width: 3px; border-radius: 2px; background: var(--accent); opacity: 0; transition: opacity .15s var(--ease); }
 .lang.on { background: var(--accent-soft); }
 .lang.on::before { opacity: 1; }
+/* while the list plays by itself, the active bar fills from the top until the next language */
+.langs.playing .lang.on::before { transform-origin: top; animation: dwell var(--dwell, 3200ms) linear both; }
+@keyframes dwell { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+.ring-num, .ring-name { transition: opacity .18s var(--ease), transform .18s var(--ease); }
+.ring-mid.out .ring-num, .ring-mid.out .ring-name { opacity: 0; transform: translateY(6px); }
 .lang h3 { font-size: var(--step-3); line-height: 1.1; display: inline; }
 .level { display: block; font-size: var(--step-0); color: var(--accent); font-weight: 500; margin-top: 6px; }
 .lang p { color: var(--ink-2); font-size: var(--step-0); margin-top: 6px; max-width: 52ch; }
@@ -333,7 +340,7 @@ section { padding-block: clamp(72px, 10vw, 128px); }
         <p>Python is where I'm strongest. The shares come from GitHub's count of the code in the four projects on this page.</p>
       </div>
       <div class="lang-grid">
-        <figure class="ring" id="ring">
+        <figure class="ring" id="ring" role="button" tabindex="0" aria-label="Show the next language">
           <svg viewBox="0 0 320 320" role="img" aria-label="Share of code by language: Python 72.5%, TypeScript 18.3%, HTML and CSS 6.9%, JavaScript 0.7%">
             <g transform="rotate(-90 160 160)" aria-hidden="true">
               <circle class="track" cx="160" cy="160" r="140"/>
@@ -706,21 +713,59 @@ document.querySelectorAll('[data-viewer]').forEach(viewer => {
   });
 });
 
-/* Languages: bklit-style ring chart; hover, tap or focus a language to light its ring */
+/* Languages: bklit-style ring chart. It plays through the languages by itself while it is on
+   screen; hover or focus pauses it, tapping a language shows that one, tapping the ring shows the next. */
 const ringArcs = [...document.querySelectorAll('#ring .arc')];
-const ringNum = document.querySelector('.ring-num'), ringName = document.querySelector('.ring-name');
-const langRows = [...document.querySelectorAll('.lang')];
+const ringEl = document.getElementById('ring'), ringMid = ringEl.querySelector('.ring-mid');
+const ringNum = ringEl.querySelector('.ring-num'), ringName = ringEl.querySelector('.ring-name');
+const langList = document.querySelector('.langs'), langRows = [...langList.querySelectorAll('.lang')];
+const DWELL = 3200;
+langList.style.setProperty('--dwell', DWELL + 'ms');
+let langNow = 0, swapTimer = 0;
 function pickLang(i) {
+  if (i === langNow && langRows[i].classList.contains('on')) return;
+  langNow = i;
   langRows.forEach((r, j) => r.classList.toggle('on', j === i));
   ringArcs.forEach((a, j) => a.classList.toggle('on', j === i));
-  ringNum.textContent = langRows[i].dataset.share + '%';
-  ringName.textContent = langRows[i].querySelector('h3').textContent;
+  const show = () => { ringNum.textContent = langRows[i].dataset.share + '%'; ringName.textContent = langRows[i].querySelector('h3').textContent; ringMid.classList.remove('out'); };
+  clearTimeout(swapTimer);
+  if (reduce.matches) return show();
+  ringMid.classList.add('out');           /* old name slides out, new one slides in */
+  swapTimer = setTimeout(show, 180);
 }
+/* autoplay */
+let inView = false, held = false, playTimer = 0, idleTimer = 0;
+function canPlay() { return inView && !held && !reduce.matches && !document.hidden; }
+function schedule() {
+  clearTimeout(playTimer);
+  langList.classList.remove('playing');
+  if (!canPlay()) return;
+  void langList.offsetWidth;              /* restart the bar's fill */
+  langList.classList.add('playing');
+  playTimer = setTimeout(() => { pickLang((langNow + 1) % langRows.length); schedule(); }, DWELL);
+}
+function hold(on) { held = on; schedule(); }
+/* after a tap, wait a little longer before playing on, so the choice can be read */
+function nudge() { held = true; schedule(); clearTimeout(idleTimer); idleTimer = setTimeout(() => hold(false), DWELL * 2); }
+const langGrid = document.querySelector('.lang-grid');
+langGrid.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') hold(true); });
+langGrid.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') hold(false); });
+langGrid.addEventListener('focusin', () => hold(true));
+langGrid.addEventListener('focusout', e => { if (!langGrid.contains(e.relatedTarget)) hold(false); });
 langRows.forEach((r, i) => {
-  r.addEventListener('pointerenter', () => pickLang(i));
+  r.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') pickLang(i); });
   r.addEventListener('focus', () => pickLang(i));
-  r.addEventListener('click', () => pickLang(i));
+  r.addEventListener('click', () => { pickLang(i); nudge(); });
 });
+function nextLang() { pickLang((langNow + 1) % langRows.length); nudge(); }
+ringEl.addEventListener('click', nextLang);
+ringEl.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); nextLang(); } });
+document.addEventListener('visibilitychange', schedule);
+reduce.addEventListener('change', schedule);
+if ('IntersectionObserver' in window) {
+  /* start once the count-up has had its moment */
+  new IntersectionObserver(es => { const was = inView; inView = es[0].isIntersecting; if (inView && !was) { clearTimeout(playTimer); playTimer = setTimeout(schedule, 1400); } else if (!inView) schedule(); }, { threshold: 0.35 }).observe(langGrid);
+}
 
 /* Commits chart: crosshair, highlighted stretch up to the cursor and a month pill (bklit ideas) */
 const months = [
