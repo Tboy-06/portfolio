@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aremu Oluwatobi, web developer</title>
+<meta name="description" content="Portfolio of Aremu Oluwatobi, a web developer who builds full-stack apps in Python and TypeScript: RUTE Trading, Content Factory, ThreatScan Pro and FoodSnap.">
+<meta name="claude:search" content="Aremu Oluwatobi portfolio, web developer, Python, TypeScript, React, FastAPI, Django, RUTE Trading, Content Factory, ThreatScan Pro, FoodSnap, GitHub Tboy-06">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F3A2D'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='15' font-weight='600' text-anchor='middle' fill='%239FDCB9'%3EAO%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400;500;600&family=Funnel+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="shots/rute-setups.webp" fetchpriority="high">
+<style>
+/* hallmark: v2.0.0 | deal: manual (scripts not installed) | genre: modern-minimal | shape: hero stage, languages index, four case studies, closing record | signature: the hero viewer, four real apps in one frame, switchable | material: real screenshots of the four apps run locally, GitHub language bytes and commit dates | absent: quotes, logos, client names, invented metrics */
+/* critique: bottle-green field and paper, Funnel Display for the name and heads, chrome stays quiet so the screenshots and the commit line carry the colour */
+/* waive 58 (word budget): the brief asks for what each project entails and the stack under it, so the four case studies carry more than 450 words; each screen still holds one idea */
+
+:root {
+  --paper: #F4F5F2;
+  --paper-2: #E8EBE7;
+  --ink: #121614;
+  --ink-2: #4E5752;
+  --ink-3: #6C756F;
+  --rule: rgba(18, 22, 20, .13);
+  --field: #0F3A2D;
+  --field-2: #174A3A;
+  --field-ink: #EAF1EC;
+  --field-ink-2: #A8C1B4;
+  --field-rule: rgba(234, 241, 236, .16);
+  --field-track: rgba(234, 241, 236, .06);
+  --mint: #9FDCB9;
+  --mint-press: #8ACFA8;
+  --accent: #0E7A4E;
+  --accent-soft: rgba(14, 122, 78, .12);
+  --shadow: rgba(4, 20, 14, .28);
+  --focus: var(--accent);
+
+  --display: "Funnel Display", "Segoe UI", system-ui, sans-serif;
+  --body: "Funnel Sans", "Segoe UI", system-ui, sans-serif;
+
+  --step-0: 1rem;
+  --step-1: 1.125rem;
+  --step-2: 1.375rem;
+  --step-3: 2rem;
+  --step-4: clamp(2.25rem, 1.6rem + 2.6vw, 3.75rem);
+  --step-5: clamp(3.25rem, 1.4rem + 7.4vw, 8.5rem);
+
+  --wrap: 1200px;
+  --gutter: clamp(20px, 4vw, 48px);
+  --gap: 32px;
+  --r-img: 12px;
+  --r-ctl: 8px;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+
+  color-scheme: light;
+  accent-color: var(--accent);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: var(--step-1);
+  line-height: 1.55;
+  text-rendering: optimizeLegibility;
+}
+img { display: block; max-width: 100%; height: auto; }
+h1, h2, h3 { font-family: var(--display); font-weight: 500; margin: 0; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+p { margin: 0; text-wrap: pretty; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
+.wrap { width: 100%; max-width: calc(var(--wrap) + 2 * var(--gutter)); margin-inline: auto; padding-inline: var(--gutter); }
+.skip { position: absolute; left: 12px; top: -48px; padding: 8px 12px; background: var(--mint); color: var(--ink); border-radius: var(--r-ctl); z-index: 10; }
+.skip:focus-visible { top: 12px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* ---------- hero (bottle-green field) ---------- */
+.hero {
+  --focus: var(--mint);
+  background: var(--field);
+  color: var(--field-ink);
+  min-height: min(100svh, 980px);
+  display: flex;
+  flex-direction: column;
+  overflow: clip;
+}
+.nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-block: 20px; }
+.wordmark { font-family: var(--display); font-weight: 600; font-size: var(--step-1); text-decoration: none; }
+.nav ul { display: flex; gap: 28px; list-style: none; margin: 0; padding: 0; align-items: center; font-size: var(--step-0); }
+.nav a, .wordmark { display: inline-flex; align-items: center; min-height: 44px; }
+.repo, .link-quiet { display: inline-flex; align-items: center; min-height: 44px; }
+.nav a { text-decoration: none; color: var(--field-ink-2); transition: color .15s var(--ease); }
+.nav a:hover { color: var(--field-ink); }
+.nav .gh { color: var(--field-ink); border: 1px solid var(--field-rule); padding: 0 16px; border-radius: var(--r-ctl); transition: background-color .15s var(--ease), border-color .15s var(--ease); }
+.nav .gh:hover { background: var(--field-2); border-color: var(--field-ink-2); }
+
+.hero-body { flex: 1; display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); grid-template-rows: auto 1fr; column-gap: var(--gap); padding-top: clamp(24px, 5vh, 56px); }
+.hero h1 { grid-column: 1 / -1; font-size: var(--step-5); line-height: .92; letter-spacing: -.035em; font-weight: 500; }
+.hero-copy { padding-top: 36px; display: flex; flex-direction: column; gap: 28px; }
+.lede { font-size: var(--step-2); line-height: 1.4; color: var(--field-ink); max-width: 22ch; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; }
+.btn {
+  display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px;
+  background: var(--mint); color: var(--ink); border: 0; border-radius: var(--r-ctl);
+  font: 500 var(--step-0) / 1 var(--body); text-decoration: none; cursor: pointer;
+  transition: background-color .15s var(--ease), transform .1s var(--ease);
+}
+.btn:hover { background: var(--mint-press); }
+.btn:active { transform: scale(.98); }
+.link-quiet { color: var(--field-ink); text-underline-offset: 5px; text-decoration-thickness: 1px; text-decoration-color: var(--field-ink-2); font-size: var(--step-0); transition: text-decoration-color .15s var(--ease); }
+.link-quiet:hover { text-decoration-color: var(--field-ink); }
+
+.stage { padding-top: 36px; display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+/* React Bits "Rubber Segment" idea: one thumb that stretches across to the picked app, then settles */
+.switch {
+  position: relative; display: inline-flex; align-self: flex-start; max-width: 100%; gap: 2px; padding: 4px;
+  background: var(--field-track); border: 1px solid var(--field-rule); border-radius: 12px;
+  overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+}
+.switch::-webkit-scrollbar { display: none; }
+.switch button {
+  position: relative; z-index: 1; flex: none; min-height: 44px;
+  font: 500 15px / 1 var(--body); color: var(--field-ink-2); background: transparent; white-space: nowrap;
+  border: 0; border-radius: var(--r-ctl); padding: 0 16px; cursor: pointer;
+  transition: color .2s var(--ease), background-color .15s var(--ease);
+}
+.switch button:hover { color: var(--field-ink); }
+.switch button[aria-pressed="true"] { color: var(--ink); background: var(--field-ink); }
+.switch button:active { transform: scale(.97); }
+.switch .thumb { display: none; position: absolute; inset: 0; background: var(--field-ink); pointer-events: none; clip-path: inset(4px 100% 4px 0 round 8px); }
+.js .switch .thumb { display: block; }
+.js .switch button[aria-pressed="true"] { background: transparent; }
+.stage-shot { flex: 1; min-height: 280px; position: relative; }
+.stage-shot img {
+  width: 100%; aspect-ratio: 1440 / 900; object-fit: cover; object-position: top left;
+  border-radius: var(--r-img) var(--r-img) 0 0; box-shadow: 0 30px 60px -20px var(--shadow);
+  view-transition-name: stage-shot;
+}
+
+/* ---------- sections ---------- */
+section { padding-block: clamp(72px, 10vw, 128px); }
+.sec-head { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); column-gap: var(--gap); row-gap: 16px; align-items: end; margin-bottom: clamp(40px, 6vw, 72px); }
+.sec-head h2 { font-size: var(--step-4); line-height: 1; letter-spacing: -.02em; }
+.sec-head p { color: var(--ink-2); max-width: 46ch; }
+
+/* languages: bklit-style ring chart beside the list */
+.lang-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: var(--gap); align-items: center; }
+.ring { position: relative; margin: 0; max-width: 420px; width: 100%; justify-self: center; }
+.ring svg { display: block; width: 100%; height: auto; }
+.ring .track { fill: none; stroke: var(--paper-2); stroke-width: 16; }
+.ring .arc { fill: none; stroke: var(--ink-3); stroke-opacity: .45; stroke-width: 16; stroke-linecap: round; transition: stroke .2s var(--ease), stroke-opacity .2s var(--ease); }
+.ring .arc.on { stroke: var(--accent); stroke-opacity: 1; }
+.ring-mid { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; pointer-events: none; }
+.ring-num { font-family: var(--display); font-size: clamp(1.75rem, 1.2rem + 1.6vw, 2.5rem); line-height: 1; font-variant-numeric: tabular-nums; }
+.ring-name { font-size: var(--step-0); color: var(--ink-2); margin-top: 6px; }
+.langs { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
+.lang { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 24px; align-items: start; padding: 22px 12px 22px 16px; border-bottom: 1px solid var(--rule); position: relative; cursor: default; transition: background-color .15s var(--ease); }
+.lang::before { content: ""; position: absolute; left: 0; top: 22px; bottom: 22px; width: 3px; border-radius: 2px; background: var(--accent); opacity: 0; transition: opacity .15s var(--ease); }
+.lang.on { background: var(--accent-soft); }
+.lang.on::before { opacity: 1; }
+.lang h3 { font-size: var(--step-3); line-height: 1.1; display: inline; }
+.level { display: block; font-size: var(--step-0); color: var(--accent); font-weight: 500; margin-top: 6px; }
+.lang p { color: var(--ink-2); font-size: var(--step-0); margin-top: 6px; max-width: 52ch; }
+.share-num { font-family: var(--display); font-size: var(--step-3); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.also { margin-top: 28px; color: var(--ink-2); font-size: var(--step-0); }
+
+/* work */
+.project { padding-block: clamp(56px, 7vw, 88px); border-top: 1px solid var(--rule); }
+.project:first-of-type { border-top: 0; padding-top: 0; }
+.p-head { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 16px 32px; align-items: end; margin-bottom: 28px; }
+.p-head h3 { font-size: var(--step-4); line-height: 1; letter-spacing: -.02em; }
+.p-meta { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; font-size: var(--step-0); color: var(--ink-2); }
+.tag { display: inline-block; padding: 4px 10px; border-radius: 6px; background: var(--accent-soft); color: var(--accent); font-weight: 500; }
+.tag.fyp { background: var(--paper-2); color: var(--ink); }
+.repo { color: var(--ink); font-weight: 500; text-underline-offset: 5px; text-decoration-thickness: 1px; text-decoration-color: var(--ink-3); transition: text-decoration-color .15s var(--ease); }
+.repo:hover { text-decoration-color: var(--ink); }
+
+.viewer figure { margin: 0; }
+.viewer img { width: 100%; aspect-ratio: 1440 / 900; object-fit: cover; object-position: top left; border-radius: var(--r-img); background: var(--paper-2); box-shadow: 0 0 0 1px var(--rule); }
+.v-bar { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 14px; }
+.v-bar figcaption { font-size: var(--step-0); color: var(--ink-2); }
+.pager { display: none; gap: 4px; align-items: center; }
+.js .pager { display: flex; }
+.pager button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  min-width: 44px; height: 44px; padding: 0 12px; border-radius: var(--r-ctl);
+  font: 500 15px / 1 var(--body); color: var(--ink-2); background: transparent; border: 1px solid transparent; cursor: pointer;
+  font-variant-numeric: tabular-nums;
+  transition: color .15s var(--ease), background-color .15s var(--ease), border-color .15s var(--ease);
+}
+.pager button:hover:not(:disabled) { background: var(--paper-2); color: var(--ink); }
+.pager button[aria-current="true"] { border-color: var(--rule); color: var(--ink); background: var(--paper); box-shadow: 0 1px 0 var(--rule); }
+.pager button:disabled { opacity: .4; cursor: default; }
+.pager svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+
+.p-body { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 4fr) minmax(0, 3fr); column-gap: var(--gap); row-gap: 32px; margin-top: 40px; }
+.p-body h4 { font: 500 var(--step-0) / 1.4 var(--body); color: var(--ink-3); margin: 0 0 10px; }
+.p-what { font-size: var(--step-2); line-height: 1.45; }
+.p-body ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; color: var(--ink-2); font-size: var(--step-0); }
+.p-body li { padding-left: 16px; position: relative; }
+.p-body li::before { content: ""; position: absolute; left: 0; top: .75em; width: 6px; height: 1px; background: var(--ink-3); }
+.stack dl { margin: 0; display: flex; flex-direction: column; gap: 12px; font-size: var(--step-0); }
+.stack dt { color: var(--ink-3); }
+.stack dd { margin: 0; color: var(--ink); }
+
+/* commits chart */
+.year { border-top: 1px solid var(--rule); }
+.chart-wrap { position: relative; }
+.chart { width: 100%; height: auto; overflow: visible; touch-action: pan-y; cursor: crosshair; }
+.chart .grid { stroke: var(--rule); stroke-width: 1; }
+.chart .axis { fill: var(--ink-3); font: 400 13px var(--body); }
+.chart .line { fill: none; stroke: var(--accent); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.chart .area { fill: var(--accent-soft); }
+.chart .line { transition: stroke-opacity .2s var(--ease); }
+.chart-wrap.on .line { stroke-opacity: .28; }
+.chart .line-hl { fill: none; stroke: var(--accent); stroke-width: 3; stroke-linecap: round; opacity: 0; transition: opacity .15s var(--ease); }
+.chart-wrap.on .line-hl, .chart-wrap.on .pill { opacity: 1; }
+.chart .pill { opacity: 0; transition: opacity .12s var(--ease); }
+.chart .pill rect { fill: var(--ink); }
+.chart .pill text { fill: var(--paper); font: 500 13px var(--body); }
+.chart .xh { stroke: var(--ink-3); stroke-width: 1; stroke-dasharray: 3 4; opacity: 0; transition: opacity .12s var(--ease); }
+.chart .dot { fill: var(--paper); stroke: var(--accent); stroke-width: 3; opacity: 0; transition: opacity .12s var(--ease); }
+.chart-wrap.on .xh, .chart-wrap.on .dot, .chart-wrap.on .tip { opacity: 1; }
+.tip {
+  position: absolute; top: 0; left: 0; pointer-events: none; opacity: 0;
+  min-width: 168px; padding: 12px 14px; border-radius: 10px; background: var(--ink); color: var(--paper);
+  font-size: 14px; line-height: 1.45; box-shadow: 0 12px 24px -8px var(--shadow);
+  transition: opacity .12s var(--ease);
+}
+.tip b { display: inline-block; font-weight: 500; background: var(--paper); color: var(--ink); border-radius: 6px; padding: 2px 8px; margin-bottom: 6px; }
+.tip .tot { font-family: var(--display); font-size: var(--step-2); display: block; font-variant-numeric: tabular-nums; color: var(--paper); }
+.tip span { display: block; color: var(--paper-2); }
+.chart-note { margin-top: 16px; font-size: var(--step-0); color: var(--ink-2); }
+
+/* footer (field again) */
+.foot { --focus: var(--mint); background: var(--field); color: var(--field-ink); padding-block: clamp(72px, 10vw, 120px) 40px; }
+.foot p { color: var(--field-ink-2); font-size: var(--step-1); max-width: 40ch; }
+.big-link { display: inline-block; margin-top: 20px; font-family: var(--display); font-size: var(--step-4); line-height: 1.05; letter-spacing: -.02em; color: var(--field-ink); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 10px; text-decoration-color: var(--field-ink-2); overflow-wrap: anywhere; transition: text-decoration-color .15s var(--ease); }
+.big-link:hover { text-decoration-color: var(--mint); }
+.repos { list-style: none; padding: 24px 0 0; margin: 48px 0 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap); border-top: 1px solid var(--field-rule); font-size: var(--step-0); }
+.repos a { color: var(--field-ink); text-decoration: none; display: flex; flex-direction: column; gap: 2px; }
+.repos a span { color: var(--field-ink-2); }
+.repos a:hover strong { text-decoration: underline; text-underline-offset: 4px; }
+.repos strong { font-weight: 500; }
+.foot .small { margin-top: 64px; font-size: 14px; max-width: none; }
+
+/* ---------- responsive ---------- */
+@media (max-width: 960px) {
+  .hero-body { grid-template-columns: minmax(0, 1fr); }
+  .stage { padding-top: 40px; }
+  .sec-head, .lang-grid { grid-template-columns: minmax(0, 1fr); }
+  .ring { max-width: 320px; margin-bottom: 40px; }
+  .p-body { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .p-what { grid-column: 1 / -1; }
+  .repos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .nav ul li:not(:last-child) { display: none; }
+  .hero h1 { font-size: clamp(2.75rem, 15vw, 4rem); }
+  .lede { font-size: var(--step-1); }
+  .p-head { grid-template-columns: minmax(0, 1fr); }
+  .p-body { grid-template-columns: minmax(0, 1fr); }
+  .repos { grid-template-columns: minmax(0, 1fr); }
+  .tip { min-width: 140px; }
+  .pager .pl { display: none; }
+  .pager button { padding: 0 10px; }
+  .v-bar { flex-direction: column; align-items: flex-start; }
+  .chart .axis, .chart .pill text { font-size: 24px; }
+  .chart .pill rect { height: 34px; y: 236px; x: -42px; width: 84px; rx: 17px; }
+  .chart .pill text { transform: translateY(4px); }
+  .switch { align-self: stretch; }
+  .lang { padding: 18px 8px 18px 14px; column-gap: 16px; }
+  .lang h3, .share-num { font-size: 1.5rem; }
+  .big-link { font-size: clamp(1.75rem, 9vw, 2.25rem); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0s !important; }
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+}
+::view-transition-old(stage-shot), ::view-transition-new(stage-shot) { animation-duration: .22s; }
+</style>
+</head>
+<body>
+<a class="skip" href="#work">Skip to the work</a>
+
+<header class="hero" id="top">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="wordmark" href="#top">Aremu Oluwatobi</a>
+    <ul>
+      <li><a href="#languages">Languages</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a class="gh" href="https://github.com/Tboy-06">GitHub</a></li>
+    </ul>
+  </nav>
+
+  <div class="wrap hero-body">
+    <h1>Aremu Oluwatobi</h1>
+    <div class="hero-copy">
+      <p class="lede">Web developer building full-stack apps in Python and TypeScript</p>
+      <div class="actions">
+        <a class="btn" href="#work">See what I've built</a>
+        <a class="link-quiet" href="https://github.com/Tboy-06">github.com/Tboy-06</a>
+      </div>
+    </div>
+    <div class="stage">
+      <div class="switch" role="group" aria-label="Show an app">
+        <span class="thumb" aria-hidden="true"></span>
+        <button type="button" aria-pressed="true" data-src="shots/rute-setups.webp" data-alt="RUTE Trading's Setups screen: trade setups with stop, entry and target on one ruler">RUTE Trading</button>
+        <button type="button" aria-pressed="false" data-src="shots/factory-create.webp" data-alt="Content Factory's Create screen: topic field, eight visual styles and a 9:16 frame monitor">Content Factory</button>
+        <button type="button" aria-pressed="false" data-src="shots/threatscan-main.webp" data-alt="ThreatScan Pro flagging a fake PayPal sign-in link as critical risk, with the features behind the verdict">ThreatScan Pro</button>
+        <button type="button" aria-pressed="false" data-src="shots/foodsnap-match.webp" data-alt="FoodSnap matching a photo of egusi soup to its recipe">FoodSnap</button>
+      </div>
+      <div class="stage-shot">
+        <img id="stage-img" src="shots/rute-setups.webp" width="1440" height="900" fetchpriority="high" alt="RUTE Trading's Setups screen: trade setups with stop, entry and target on one ruler">
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="languages" aria-labelledby="lang-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="lang-h">What I write in</h2>
+        <p>Python is where I'm strongest. The shares come from GitHub's count of the code in the four projects on this page.</p>
+      </div>
+      <div class="lang-grid">
+        <figure class="ring" id="ring">
+          <svg viewBox="0 0 320 320" role="img" aria-label="Share of code by language: Python 72.5%, TypeScript 18.3%, HTML and CSS 6.9%, JavaScript 0.7%">
+            <g transform="rotate(-90 160 160)" aria-hidden="true">
+              <circle class="track" cx="160" cy="160" r="140"/>
+              <circle class="track" cx="160" cy="160" r="116"/>
+              <circle class="track" cx="160" cy="160" r="92"/>
+              <circle class="track" cx="160" cy="160" r="68"/>
+              <circle class="arc on" data-i="0" cx="160" cy="160" r="140" pathLength="100" stroke-dasharray="72.5 100"/>
+              <circle class="arc" data-i="1" cx="160" cy="160" r="116" pathLength="100" stroke-dasharray="18.3 100"/>
+              <circle class="arc" data-i="2" cx="160" cy="160" r="92" pathLength="100" stroke-dasharray="6.9 100"/>
+              <circle class="arc" data-i="3" cx="160" cy="160" r="68" pathLength="100" stroke-dasharray="0.7 100"/>
+            </g>
+          </svg>
+          <figcaption class="ring-mid" aria-hidden="true"><span class="ring-num">72.5%</span><span class="ring-name">Python</span></figcaption>
+        </figure>
+        <ul class="langs">
+          <li class="lang on" data-i="0" data-share="72.5" tabindex="0">
+            <div><h3>Python</h3><span class="level">Main language, in 4 of 4 projects</span>
+            <p>FastAPI and Django backends, scikit-learn models, pandas for data, and Pillow with FFmpeg for video.</p></div>
+            <span class="share-num" data-to="72">72%</span>
+          </li>
+          <li class="lang" data-i="1" data-share="18.3" tabindex="0">
+            <div><h3>TypeScript</h3><span class="level">Strong, in 2 of 4 projects</span>
+            <p>React frontends for RUTE Trading and Content Factory, with Vite, Tailwind and a design system.</p></div>
+            <span class="share-num" data-to="18">18%</span>
+          </li>
+          <li class="lang" data-i="2" data-share="6.9" tabindex="0">
+            <div><h3>HTML and CSS</h3><span class="level">Strong, in 3 of 4 projects</span>
+            <p>Django templates for FoodSnap and the styling behind every interface here.</p></div>
+            <span class="share-num" data-to="7">7%</span>
+          </li>
+          <li class="lang" data-i="3" data-share="0.7" tabindex="0">
+            <div><h3>JavaScript</h3><span class="level">Working, in 2 of 4 projects</span>
+            <p>Smaller browser scripts in FoodSnap and RUTE Trading.</p></div>
+            <span class="share-num" data-to="1">1%</span>
+          </li>
+        </ul>
+      </div>
+      <p class="also">Also in the projects: SQLite, Docker, Git, Streamlit and Jupyter notebooks.</p>
+    </div>
+  </section>
+
+  <section id="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="work-h">What I've built</h2>
+        <p>Two personal projects and two final year projects. Every screenshot is the real app, running on my machine.</p>
+      </div>
+
+      <article class="project" aria-labelledby="p-rute">
+        <div class="p-head">
+          <h3 id="p-rute">RUTE Trading</h3>
+          <div class="p-meta"><span class="tag">Personal project</span><span>2026</span><a class="repo" href="https://github.com/Tboy-06/RUTE-Trading">Code on GitHub</a></div>
+        </div>
+        <div class="viewer" data-viewer>
+          <figure>
+            <img src="shots/rute-setups.webp" width="1440" height="900" loading="lazy" alt="RUTE Trading's Setups screen: trade setups with stop, entry and target on one ruler">
+            <div class="v-bar">
+              <figcaption>Setups: each trade's risk and reward on one ruler</figcaption>
+              <nav class="pager" aria-label="RUTE Trading screens"></nav>
+            </div>
+          </figure>
+          <template>
+            <i data-src="shots/rute-setups.webp" data-cap="Setups: each trade's risk and reward on one ruler" data-alt="RUTE Trading's Setups screen: trade setups with stop, entry and target on one ruler"></i>
+            <i data-src="shots/rute-markets.webp" data-cap="Markets: every scanned market and its latest signal" data-alt="RUTE Trading's Markets screen: a table of scanned markets"></i>
+            <i data-src="shots/rute-analysis.webp" data-cap="Analysis: a price chart with the setup drawn on it" data-alt="RUTE Trading's Analysis screen with a candlestick chart"></i>
+            <i data-src="shots/rute-lab.webp" data-cap="Strategy lab: walk-forward tuning of a strategy" data-alt="RUTE Trading's Strategy lab screen"></i>
+          </template>
+        </div>
+        <div class="p-body">
+          <p class="p-what">A market scanner and practice desk. It scans about 270 markets, backtests four strategies on each, and only shows a setup once it passes 24 checks. You practise on a $10,000 paper account.</p>
+          <div>
+            <h4>What's inside</h4>
+            <ul>
+              <li>Results counted in R after costs, and a strategy needs 20 trades before it counts as proven</li>
+              <li>Strategy lab with walk-forward tuning across 12 conditions</li>
+              <li>Paper trades watched against stop and target every 15 seconds</li>
+              <li>scrypt passwords, locked after five wrong tries</li>
+            </ul>
+          </div>
+          <div class="stack">
+            <h4>Built with</h4>
+            <dl>
+              <div><dt>Backend</dt><dd>Python, FastAPI, pandas, scikit-learn, yfinance</dd></div>
+              <div><dt>Frontend</dt><dd>React, TypeScript, Astryx, Lightweight Charts</dd></div>
+              <div><dt>Code</dt><dd>Python 64%, TypeScript 26%, CSS 6%, JavaScript 3%</dd></div>
+            </dl>
+          </div>
+        </div>
+      </article>
+
+      <article class="project" aria-labelledby="p-cf">
+        <div class="p-head">
+          <h3 id="p-cf">Content Factory</h3>
+          <div class="p-meta"><span class="tag">Personal project</span><span>2026</span><a class="repo" href="https://github.com/Tboy-06/CONTENT-FACTORY">Code on GitHub</a></div>
+        </div>
+        <div class="viewer" data-viewer>
+          <figure>
+            <img src="shots/factory-create.webp" width="1440" height="900" loading="lazy" alt="Content Factory's Create screen: topic field, eight visual styles and a 9:16 frame monitor">
+            <div class="v-bar">
+              <figcaption>Create: pick a topic, a style and a narrator</figcaption>
+              <nav class="pager" aria-label="Content Factory screens"></nav>
+            </div>
+          </figure>
+          <template>
+            <i data-src="shots/factory-create.webp" data-cap="Create: pick a topic, a style and a narrator" data-alt="Content Factory's Create screen: topic field, eight visual styles and a 9:16 frame monitor"></i>
+            <i data-src="shots/factory-niche.webp" data-cap="Niche scorer: rate a topic before making the video" data-alt="Content Factory's Niche scorer screen"></i>
+            <i data-src="shots/factory-settings.webp" data-cap="Settings: render and voice options" data-alt="Content Factory's Settings screen"></i>
+          </template>
+        </div>
+        <div class="p-body">
+          <p class="p-what">Turns a topic into a narrated video for YouTube, short or long, on an ordinary laptop with no paid APIs. It writes the script, renders the frames and mixes the sound.</p>
+          <div>
+            <h4>What's inside</h4>
+            <ul>
+              <li>Eight visual styles, from archival documentary to pixel art</li>
+              <li>60fps rendering with Pillow and FFmpeg on a 16 GB laptop</li>
+              <li>Three-layer soundtrack mastered to -14 LUFS, with karaoke subtitles</li>
+              <li>A niche scorer and a publishing kit for every video</li>
+            </ul>
+          </div>
+          <div class="stack">
+            <h4>Built with</h4>
+            <dl>
+              <div><dt>Backend</dt><dd>Python, FastAPI, Pillow, FFmpeg, Edge-TTS</dd></div>
+              <div><dt>Frontend</dt><dd>React 19, Vite 6, Tailwind 4, TypeScript</dd></div>
+              <div><dt>Code</dt><dd>Python 71%, TypeScript 24%, Jupyter 3%, HTML 2%</dd></div>
+            </dl>
+          </div>
+        </div>
+      </article>
+
+      <article class="project" aria-labelledby="p-ts">
+        <div class="p-head">
+          <h3 id="p-ts">ThreatScan Pro</h3>
+          <div class="p-meta"><span class="tag fyp">Final year project</span><span>2026</span><a class="repo" href="https://github.com/Tboy-06/for-now">Code on GitHub</a></div>
+        </div>
+        <div class="viewer">
+          <figure>
+            <img src="shots/threatscan-main.webp" width="1440" height="900" loading="lazy" alt="ThreatScan Pro flagging a fake PayPal sign-in link as critical risk, with the features behind the verdict">
+            <div class="v-bar"><figcaption>A fake sign-in link, flagged as critical risk</figcaption></div>
+          </figure>
+        </div>
+        <div class="p-body">
+          <p class="p-what">Checks a link for phishing before you open it. It reads 36 features from the URL and three models vote on the verdict, trained on 5,000 URLs.</p>
+          <div>
+            <h4>What's inside</h4>
+            <ul>
+              <li>Random forest, linear SVM and decision tree, voting together</li>
+              <li>Expands shortened links before scoring them</li>
+              <li>Shows which features pushed the verdict</li>
+              <li>Every scan logged to SQLite with parameterised queries</li>
+            </ul>
+          </div>
+          <div class="stack">
+            <h4>Built with</h4>
+            <dl>
+              <div><dt>App</dt><dd>Python, Streamlit, SQLite</dd></div>
+              <div><dt>Models</dt><dd>scikit-learn, pandas, NumPy, joblib</dd></div>
+              <div><dt>Code</dt><dd>Python 100%</dd></div>
+            </dl>
+          </div>
+        </div>
+      </article>
+
+      <article class="project" aria-labelledby="p-fs">
+        <div class="p-head">
+          <h3 id="p-fs">FoodSnap</h3>
+          <div class="p-meta"><span class="tag fyp">Final year project</span><span>2026</span><a class="repo" href="https://github.com/Tboy-06/FOODSNAP">Code on GitHub</a></div>
+        </div>
+        <div class="viewer" data-viewer>
+          <figure>
+            <img src="shots/foodsnap-match.webp" width="1440" height="900" loading="lazy" alt="FoodSnap matching a photo of egusi soup to its recipe">
+            <div class="v-bar">
+              <figcaption>Match: a photo of egusi soup, matched to its recipe</figcaption>
+              <nav class="pager" aria-label="FoodSnap screens"></nav>
+            </div>
+          </figure>
+          <template>
+            <i data-src="shots/foodsnap-match.webp" data-cap="Match: a photo of egusi soup, matched to its recipe" data-alt="FoodSnap matching a photo of egusi soup to its recipe"></i>
+            <i data-src="shots/foodsnap-home.webp" data-cap="Home: upload a photo or pick a dish" data-alt="FoodSnap's home page with an upload box and dish photos"></i>
+            <i data-src="shots/foodsnap-cook.webp" data-cap="Cook: the recipe, one step at a time" data-alt="FoodSnap's cooking assistant for jollof rice"></i>
+          </template>
+        </div>
+        <div class="p-body">
+          <p class="p-what">Take a photo of a Nigerian dish and get its recipe. It compares your photo with known dishes, then walks you through cooking it step by step.</p>
+          <div>
+            <h4>What's inside</h4>
+            <ul>
+              <li>Matching by cosine similarity, with DenseNet201 features when TensorFlow is installed</li>
+              <li>A colour and texture encoder as the fallback</li>
+              <li>Accounts, saved favourites and an admin dashboard</li>
+              <li>Docker setup and a Django test suite</li>
+            </ul>
+          </div>
+          <div class="stack">
+            <h4>Built with</h4>
+            <dl>
+              <div><dt>Backend</dt><dd>Python, Django, NumPy, Pillow</dd></div>
+              <div><dt>Frontend</dt><dd>Django templates, HTML, CSS, JavaScript</dd></div>
+              <div><dt>Code</dt><dd>HTML 60%, Python 35%, CSS 4%, JavaScript 1%</dd></div>
+            </dl>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="year" aria-labelledby="year-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="year-h">2026 in commits</h2>
+        <p>173 public commits across these four repos since April. The final year projects came first, then the personal builds took over.</p>
+      </div>
+      <div class="chart-wrap" id="chart">
+        <svg class="chart" viewBox="0 0 740 264" role="img" aria-labelledby="chart-t">
+          <title id="chart-t">Commits per month in 2026: April 11, May 7, June 3, July 0, August 1, September 4, October 0, November 57, December 90</title>
+          <g aria-hidden="true">
+            <line class="grid" x1="48" x2="700" y1="232" y2="232"/>
+            <line class="grid" x1="48" x2="700" y1="128" y2="128"/>
+            <line class="grid" x1="48" x2="700" y1="24" y2="24"/>
+            <text class="axis" x="40" y="236" text-anchor="end">0</text>
+            <text class="axis" x="40" y="132" text-anchor="end">50</text>
+            <text class="axis" x="40" y="28" text-anchor="end">100</text>
+            <text class="axis" x="48" y="258" text-anchor="middle">Apr</text>
+            <text class="axis" x="129.5" y="258" text-anchor="middle">May</text>
+            <text class="axis" x="211" y="258" text-anchor="middle">Jun</text>
+            <text class="axis" x="292.5" y="258" text-anchor="middle">Jul</text>
+            <text class="axis" x="374" y="258" text-anchor="middle">Aug</text>
+            <text class="axis" x="455.5" y="258" text-anchor="middle">Sep</text>
+            <text class="axis" x="537" y="258" text-anchor="middle">Oct</text>
+            <text class="axis" x="618.5" y="258" text-anchor="middle">Nov</text>
+            <text class="axis" x="700" y="258" text-anchor="middle">Dec</text>
+            <path class="area" d="M48.0 209.1 C75.2 211.9 102.3 214.7 129.5 217.4 C156.7 220.2 183.8 223.3 211.0 225.8 C238.2 228.2 265.3 232.0 292.5 232.0 C319.7 232.0 346.8 231.3 374.0 229.9 C401.2 228.5 428.3 223.7 455.5 223.7 C482.7 223.7 509.8 232.0 537.0 232.0 C564.2 232.0 591.3 144.6 618.5 113.4 C645.7 82.2 672.8 67.7 700.0 44.8 L700 232 L48 232 Z"/>
+            <path class="line" d="M48.0 209.1 C75.2 211.9 102.3 214.7 129.5 217.4 C156.7 220.2 183.8 223.3 211.0 225.8 C238.2 228.2 265.3 232.0 292.5 232.0 C319.7 232.0 346.8 231.3 374.0 229.9 C401.2 228.5 428.3 223.7 455.5 223.7 C482.7 223.7 509.8 232.0 537.0 232.0 C564.2 232.0 591.3 144.6 618.5 113.4 C645.7 82.2 672.8 67.7 700.0 44.8"/>
+            <clipPath id="hl-clip"><rect class="hl-rect" x="0" y="0" width="0" height="264"/></clipPath>
+            <path class="line-hl" clip-path="url(#hl-clip)" d="M48.0 209.1 C75.2 211.9 102.3 214.7 129.5 217.4 C156.7 220.2 183.8 223.3 211.0 225.8 C238.2 228.2 265.3 232.0 292.5 232.0 C319.7 232.0 346.8 231.3 374.0 229.9 C401.2 228.5 428.3 223.7 455.5 223.7 C482.7 223.7 509.8 232.0 537.0 232.0 C564.2 232.0 591.3 144.6 618.5 113.4 C645.7 82.2 672.8 67.7 700.0 44.8"/>
+            <line class="xh" x1="0" x2="0" y1="24" y2="232"/>
+            <circle class="dot" r="6" cx="0" cy="0"/>
+            <g class="pill" transform="translate(0 0)"><rect x="-30" y="241" width="60" height="24" rx="12"/><text x="0" y="257" text-anchor="middle">Apr</text></g>
+          </g>
+        </svg>
+        <div class="tip" aria-hidden="true"></div>
+      </div>
+      <p class="chart-note">Hover or tap the line to see which project each month's commits went to.</p>
+      <div class="sr"><table>
+        <caption>Public commits per month, 2026</caption>
+        <thead><tr><th>Month</th><th>Commits</th><th>Projects</th></tr></thead>
+        <tbody>
+          <tr><td>April</td><td>11</td><td>ThreatScan Pro 11</td></tr>
+          <tr><td>May</td><td>7</td><td>ThreatScan Pro 7</td></tr>
+          <tr><td>June</td><td>3</td><td>ThreatScan Pro 3</td></tr>
+          <tr><td>July</td><td>0</td><td>None</td></tr>
+          <tr><td>August</td><td>1</td><td>FoodSnap 1</td></tr>
+          <tr><td>September</td><td>4</td><td>FoodSnap 4</td></tr>
+          <tr><td>October</td><td>0</td><td>None</td></tr>
+          <tr><td>November</td><td>57</td><td>Content Factory 57</td></tr>
+          <tr><td>December</td><td>90</td><td>Content Factory 62, RUTE Trading 28</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>All four projects are public. Read the code, open an issue, or fork one.</p>
+    <a class="big-link" href="https://github.com/Tboy-06">github.com/Tboy-06</a>
+    <ul class="repos">
+      <li><a href="https://github.com/Tboy-06/RUTE-Trading"><strong>RUTE Trading</strong><span>RUTE-Trading</span></a></li>
+      <li><a href="https://github.com/Tboy-06/CONTENT-FACTORY"><strong>Content Factory</strong><span>CONTENT-FACTORY</span></a></li>
+      <li><a href="https://github.com/Tboy-06/for-now"><strong>ThreatScan Pro</strong><span>for-now</span></a></li>
+      <li><a href="https://github.com/Tboy-06/FOODSNAP"><strong>FoodSnap</strong><span>FOODSNAP</span></a></li>
+    </ul>
+    <p class="small">Aremu Oluwatobi, 2026. Screenshots taken from the apps running locally in December 2026.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/animejs@4.5.0/dist/bundles/anime.umd.min.js" defer></script>
+<script>
+document.documentElement.classList.add('js');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+const A = () => window.anime;
+
+/* Swap an image only after the new one has decoded, with a cross-fade where supported. */
+async function swapImage(img, src, alt) {
+  const next = new Image();
+  next.src = src;
+  try { await next.decode(); } catch (e) {}
+  const apply = () => { img.src = src; img.alt = alt; };
+  if (document.startViewTransition && !reduce.matches) await document.startViewTransition(apply).finished.catch(() => {});
+  else apply();
+}
+
+/* Hero switcher: React Bits "Rubber Segment" idea, ported to anime.js.
+   The thumb is a clip-path window: it first stretches over the old and new app, then settles on the new one. */
+const sw = document.querySelector('.switch');
+const thumb = sw.querySelector('.thumb');
+const swBtns = [...sw.querySelectorAll('button')];
+const stageImg = document.getElementById('stage-img');
+const edge = { l: 0, r: 0 };
+let thumbAnim = null;
+function bounds(btn) { return { l: btn.offsetLeft, r: btn.offsetLeft + btn.offsetWidth }; }
+function paintThumb() {
+  const W = sw.scrollWidth;
+  thumb.style.width = W + 'px';
+  thumb.style.clipPath = 'inset(4px ' + (W - edge.r) + 'px 4px ' + edge.l + 'px round 8px)';
+}
+function placeThumb(btn) { Object.assign(edge, bounds(btn)); paintThumb(); }
+function moveThumb(btn) {
+  const to = bounds(btn);
+  if (thumbAnim) thumbAnim.pause();
+  if (reduce.matches || !A()) { Object.assign(edge, to); paintThumb(); return; }
+  const span = { l: Math.min(edge.l, to.l), r: Math.max(edge.r, to.r) };
+  const tl = A().createTimeline({ onUpdate: paintThumb });
+  tl.add(edge, { l: span.l, r: span.r, duration: 140, ease: 'out(2)', onUpdate: paintThumb })
+    .add(edge, { l: to.l, r: to.r, duration: 420, ease: A().spring ? A().spring({ bounce: .35, duration: 420 }) : 'out(4)', onUpdate: paintThumb });
+  thumbAnim = tl;
+}
+swBtns.forEach(btn => btn.addEventListener('click', () => {
+  swBtns.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+  moveThumb(btn);
+  btn.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: reduce.matches ? 'auto' : 'smooth' });
+  swapImage(stageImg, btn.dataset.src, btn.dataset.alt);
+}));
+const current = () => swBtns.find(b => b.getAttribute('aria-pressed') === 'true');
+placeThumb(current());
+document.fonts && document.fonts.ready.then(() => placeThumb(current()));
+new ResizeObserver(() => placeThumb(current())).observe(sw);
+
+/* Project viewers: shadcn-style pagination (labels hide on phones, chevrons stay) */
+const chevL = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>';
+const chevR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>';
+document.querySelectorAll('[data-viewer]').forEach(viewer => {
+  const shots = [...viewer.querySelector('template').content.querySelectorAll('i')].map(i => ({ ...i.dataset }));
+  const img = viewer.querySelector('img');
+  const cap = viewer.querySelector('figcaption');
+  const pager = viewer.querySelector('.pager');
+  let at = 0;
+  const mk = (html, aria) => { const b = document.createElement('button'); b.type = 'button'; b.innerHTML = html; if (aria) b.setAttribute('aria-label', aria); pager.append(b); return b; };
+  const prev = mk(chevL + '<span class="pl">Previous</span>', 'Previous screen');
+  const nums = shots.map((s, i) => mk(String(i + 1), 'Screen ' + (i + 1) + ' of ' + shots.length));
+  const next = mk('<span class="pl">Next</span>' + chevR, 'Next screen');
+  const show = i => {
+    at = i;
+    nums.forEach((b, j) => j === i ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current'));
+    prev.disabled = i === 0; next.disabled = i === shots.length - 1;
+    cap.textContent = shots[i].cap;
+    swapImage(img, shots[i].src, shots[i].alt);
+  };
+  prev.addEventListener('click', () => at > 0 && show(at - 1));
+  next.addEventListener('click', () => at < shots.length - 1 && show(at + 1));
+  nums.forEach((b, i) => b.addEventListener('click', () => show(i)));
+  nums[0].setAttribute('aria-current', 'true'); prev.disabled = true;
+  /* swipe between screens on touch screens */
+  let x0 = null;
+  img.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
+  img.addEventListener('touchend', e => {
+    if (x0 === null) return;
+    const dx = e.changedTouches[0].clientX - x0; x0 = null;
+    if (Math.abs(dx) > 50) dx < 0 ? next.click() : prev.click();
+  });
+});
+
+/* Languages: bklit-style ring chart; hover, tap or focus a language to light its ring */
+const ringArcs = [...document.querySelectorAll('#ring .arc')];
+const ringNum = document.querySelector('.ring-num'), ringName = document.querySelector('.ring-name');
+const langRows = [...document.querySelectorAll('.lang')];
+function pickLang(i) {
+  langRows.forEach((r, j) => r.classList.toggle('on', j === i));
+  ringArcs.forEach((a, j) => a.classList.toggle('on', j === i));
+  ringNum.textContent = langRows[i].dataset.share + '%';
+  ringName.textContent = langRows[i].querySelector('h3').textContent;
+}
+langRows.forEach((r, i) => {
+  r.addEventListener('pointerenter', () => pickLang(i));
+  r.addEventListener('focus', () => pickLang(i));
+  r.addEventListener('click', () => pickLang(i));
+});
+
+/* Commits chart: crosshair, highlighted stretch up to the cursor and a month pill (bklit ideas) */
+const months = [
+  ['April 2026', 11, 'ThreatScan Pro 11'], ['May 2026', 7, 'ThreatScan Pro 7'], ['June 2026', 3, 'ThreatScan Pro 3'],
+  ['July 2026', 0, 'No public commits'], ['August 2026', 1, 'FoodSnap 1'], ['September 2026', 4, 'FoodSnap 4'],
+  ['October 2026', 0, 'No public commits'], ['November 2026', 57, 'Content Factory 57'], ['December 2026', 90, 'Content Factory 62|RUTE Trading 28']
+];
+const ys = [209.1, 217.4, 225.8, 232, 229.9, 223.7, 232, 113.4, 44.8];
+const X0 = 48, STEP = 81.5;
+const chartWrap = document.getElementById('chart');
+const chartSvg = chartWrap.querySelector('svg');
+const xh = chartSvg.querySelector('.xh'), dot = chartSvg.querySelector('.dot'), tip = chartWrap.querySelector('.tip');
+const hlRect = chartSvg.querySelector('.hl-rect'), pill = chartSvg.querySelector('.pill'), pillText = pill.querySelector('text');
+function point(clientX) {
+  const r = chartSvg.getBoundingClientRect();
+  const vx = (clientX - r.left) / r.width * 740;
+  const i = Math.max(0, Math.min(8, Math.round((vx - X0) / STEP)));
+  const x = X0 + i * STEP, [label, total, parts] = months[i];
+  xh.setAttribute('x1', x); xh.setAttribute('x2', x);
+  dot.setAttribute('cx', x); dot.setAttribute('cy', ys[i]);
+  hlRect.setAttribute('width', x + 4);
+  pill.setAttribute('transform', 'translate(' + x + ' 0)');
+  pillText.textContent = label.slice(0, 3);
+  tip.innerHTML = '<b>' + label + '</b><span class="tot">' + total + ' commit' + (total === 1 ? '' : 's') + '</span>' + parts.split('|').map(p => '<span>' + p + '</span>').join('');
+  const px = x / 740 * r.width, py = ys[i] / 264 * r.height, tw = tip.offsetWidth;
+  const left = px + 16 + tw > r.width ? px - 16 - tw : px + 16;
+  tip.style.transform = 'translate(' + Math.max(0, left) + 'px,' + Math.max(0, py - 40) + 'px)';
+  chartWrap.classList.add('on');
+}
+chartSvg.addEventListener('pointermove', e => point(e.clientX));
+chartSvg.addEventListener('pointerdown', e => point(e.clientX));
+chartSvg.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') chartWrap.classList.remove('on'); });
+document.addEventListener('pointerdown', e => { if (!chartWrap.contains(e.target)) chartWrap.classList.remove('on'); });
+
+/* Reveals, once each, when they scroll into view (anime.js): the commit line draws in,
+   the language rings sweep round while the shares count up (React Bits "Count Up" idea). */
+function onView(el, fn, threshold) {
+  const io = new IntersectionObserver(es => { if (es[0].isIntersecting) { io.disconnect(); fn(); } }, { threshold });
+  io.observe(el);
+}
+window.addEventListener('load', () => {
+  if (reduce.matches || !A() || !('IntersectionObserver' in window)) return;
+  const { animate, svg: asvg } = A();
+  const line = chartSvg.querySelector('.line'), area = chartSvg.querySelector('.area');
+  onView(chartSvg, () => {
+    const [d] = asvg.createDrawable(line);
+    animate(d, { draw: ['0 0', '0 1'], duration: 1400, ease: 'out(3)' });
+    animate(area, { opacity: [0, 1], duration: 600, delay: 900, ease: 'out(2)' });
+  }, 0.5);
+  const ring = document.getElementById('ring');
+  onView(ring, () => {
+    ringArcs.forEach((a, i) => {
+      const share = parseFloat(langRows[i].dataset.share), st = { v: 0 };
+      a.setAttribute('stroke-dasharray', '0 100');
+      animate(st, { v: share, duration: 1200, delay: i * 120, ease: 'out(3)', onUpdate: () => a.setAttribute('stroke-dasharray', st.v.toFixed(2) + ' 100') });
+    });
+    langRows.forEach((r, i) => {
+      const el = r.querySelector('.share-num'), to = +el.dataset.to, st = { v: 0 };
+      animate(st, { v: to, duration: 1200, delay: i * 120, ease: 'out(3)', onUpdate: () => { el.textContent = Math.round(st.v) + '%'; } });
+    });
+    const st = { v: 0 }, first = parseFloat(langRows[0].dataset.share);
+    animate(st, { v: first, duration: 1200, ease: 'out(3)', onUpdate: () => { if (langRows[0].classList.contains('on')) ringNum.textContent = st.v.toFixed(1) + '%'; } });
+  }, 0.4);
+});
+</script>
+</body>
+</html>
